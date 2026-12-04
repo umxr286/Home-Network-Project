@@ -1,0 +1,26 @@
+# Finding the IP address of my laptop
+
+*Using the command 'ipconfig' - for linux, it would be 'ifconfig'
+
+C:\Users\umara> ipconfig
+
+Windows IP Configuration
+
+Wireless LAN adapter WiFi:
+
+   Connection-specific DNS Suffix  . : lan
+   IPv6 Address. . . . . . . . . . . : 2a00:23c6:d5a8:6101::889
+   IPv6 Address. . . . . . . . . . . : 2a00:23c6:d5a8:6101:a19b:5f8c:3f57:90be
+   Temporary IPv6 Address. . . . . . : 2a00:23c6:d5a8:6101:38af:9dc:e992:8f6d
+   Link-local IPv6 Address . . . . . : fe80::885:c418:89fc:7cfa%20
+   IPv4 Address. . . . . . . . . . . : 192.168.1.236
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : fe80::d21b:f4ff:fefe:27c0%20
+                                       192.168.X.XXX
+
+# Finding the IP address of my Iphone
+
+Instructions:
+1. Settings
+2. WIFI
+3. Click the blue i icon next to your WIFI and scroll down to the IPv4 Address Section
